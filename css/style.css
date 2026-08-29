@@ -1561,3 +1561,190 @@ button {
     }
 
 }
+
+/* =========================
+   COMMERCIAL OFFERS
+========================= */
+
+.offers-grid {
+    margin-top: 64px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.offer-card {
+    position: relative;
+    max-width: 720px;
+    padding: 38px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(124, 77, 255, 0.10),
+            rgba(255, 255, 255, 0.02)
+        );
+    overflow: hidden;
+}
+
+.offer-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        #7c4dff,
+        transparent
+    );
+}
+
+.offer-tag {
+    margin-bottom: 18px;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    color: #8f6cff;
+}
+
+.offer-card h3 {
+    max-width: 520px;
+    margin-bottom: 14px;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    line-height: 1.05;
+}
+
+.offer-description {
+    max-width: 560px;
+    margin-bottom: 28px;
+    color: rgba(255, 255, 255, 0.58);
+    line-height: 1.7;
+}
+
+.offer-features {
+    display: grid;
+    gap: 10px;
+    margin: 0 0 32px;
+    padding: 0;
+    list-style: none;
+}
+
+.offer-features li {
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.offer-features li::before {
+    content: "→";
+    margin-right: 10px;
+    color: #8f6cff;
+}
+
+.offer-price {
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.offer-price > span {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.offer-price strong {
+    display: block;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+.offer-note {
+    margin-top: 8px;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.42);
+}
+
+/* =========================
+   OFFERS CTA
+========================= */
+
+.offers-cta {
+    position: relative;
+    margin-top: 24px;
+    padding: 46px 48px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 18px;
+    background:
+        linear-gradient(
+            120deg,
+            rgba(124, 77, 255, 0.14),
+            rgba(255, 255, 255, 0.02)
+        );
+}
+
+.offers-cta-label {
+    margin-bottom: 14px;
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    color: #8f6cff;
+}
+
+.offers-cta h3 {
+    max-width: 750px;
+    margin-bottom: 16px;
+    font-size: clamp(1.7rem, 3vw, 2.7rem);
+    line-height: 1.08;
+}
+
+.offers-cta h3 span {
+    color: #8f6cff;
+}
+
+.offers-cta-copy {
+    max-width: 650px;
+    margin-bottom: 28px;
+    color: rgba(255, 255, 255, 0.58);
+    line-height: 1.7;
+}
+
+.offers-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 22px;
+    border-radius: 8px;
+    background: #7c4dff;
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.offers-cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(124, 77, 255, 0.25);
+}
+
+.offers-cta-button:active {
+    transform: translateY(1px);
+}
+
+@media (max-width: 640px) {
+    .offers-grid {
+        grid-template-columns: 1fr;
+        margin-top: 40px;
+    }
+
+    .offer-card {
+        padding: 26px 22px;
+    }
+
+    .offers-cta {
+    padding: 30px 22px;
+}
+}
